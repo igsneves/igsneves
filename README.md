@@ -18,7 +18,7 @@ Tenho conhecimentos em Java, Python, JavaScript, React, Next.js, HTML, CSS e MyS
 <div align="center">
   <img
     src="https://raw.githubusercontent.com/igsneves/igsneves/main/igor_terminal_github.gif"
-    width="100%"
+    width="80%"
     alt="Terminal animado - Igor Neves"
   >
 </div>
