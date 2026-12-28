@@ -7,6 +7,12 @@
   >
 </div>
 
+<div> 
+  <a href="https://www.linkedin.com/in/igor-neves-6246182b7" target="_blank">
+    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank", position="center">
+  </a> 
+</div>
+
 ---
 
 ## 🧑🏻‍💻 Igor da Silva Neves
@@ -34,12 +40,6 @@ Tenho conhecimentos em Java, Python, JavaScript, React, Next.js, HTML, CSS e MyS
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/igsneves/igsneves/output/github-contribution-grid-snake-dark.svg">
   <img align="center" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/igsneves/igsneves/output/github-contribution-grid-snake.svg">
 </picture>
-
-<div> 
-  <a href="https://www.linkedin.com/in/igor-neves-6246182b7" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
-  </a> 
-</div>
 
 ---
 
