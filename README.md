@@ -1,3 +1,14 @@
+
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/igsneves/igsneves/main/igor_terminal_github.gif"
+    width="80%"
+    alt="Terminal animado - Igor Neves"
+  >
+</div>
+
+---
+
 ## 🧑🏻‍💻 Igor da Silva Neves
 
 Sou estudante de Engenharia de Software e desenvolvedor freelancer, interessado em criar soluções tecnológicas que atendam às necessidades reais. Gosto de participar de todas as etapas de um projeto, desde a ideia inicial e definição dos requisitos até o desenvolvimento, testes e implementação.
@@ -11,21 +22,6 @@ Tenho conhecimentos em Java, Python, JavaScript, React, Next.js, HTML, CSS e MyS
 📫 Aberto a oportunidades de estágio, posições júnior e projetos freelance.
 
 ---
-
-
-
-
-<div align="center">
-  <img
-    src="https://raw.githubusercontent.com/igsneves/igsneves/main/igor_terminal_github.gif"
-    width="80%"
-    alt="Terminal animado - Igor Neves"
-  >
-</div>
-
-
-
-
 
 
 ---
