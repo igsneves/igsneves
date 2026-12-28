@@ -79,8 +79,20 @@ Linguagens
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
 />
 
-  <img align="center" alt="Igor-MySQL" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
+<img
+  align="left"
+  alt="CSS"
+  title="CSS"
+  border_radius=10px
+  width="50px"
+  style="padding-right: 10px;"  
+  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg"
+/>
 </div>
+
+Frameworks e Mobile
+
+
 
 
 ---
