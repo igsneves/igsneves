@@ -128,14 +128,12 @@ Tenho conhecimentos em **Java, Python, JavaScript, React, Next.js, HTML, CSS e M
   <a href="https://www.linkedin.com/in/igor-neves-6246182b7" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-
-  <br><br>
-
-  <a href="mailto:igornevesreg@gmail.com">
+    <a href="mailto:igornevesreg@gmail.com">
     <strong>✉️ igornevesreg@gmail.com</strong>
   </a>
 
   <br><br>
+
 
 </div>
 
