@@ -131,6 +131,9 @@ Tenho conhecimentos em **Java, Python, JavaScript, React, Next.js, HTML, CSS e M
   <a href="mailto:SEU_EMAIL@gmail.com">igornevesreg@gmail.com</a>
 </div>
 
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=1000&color=E87979&center=true&vCenter=true&width=500&lines=%3E+Obrigado+pela+visita!+At%C3%A9+logo+%F0%9F%91%8B" />
+</div>
 
 </div>
 
