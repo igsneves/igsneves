@@ -12,9 +12,11 @@ Tenho conhecimentos em Java, Python, JavaScript, React, Next.js, HTML, CSS e MyS
 
 ---
 
+
 <div align="center">
-  <img src="./igor_github_termina(1).gif" width="100%">
+  <img src="./igor_github_terminal%20(1).gif" width="100%" alt="Terminal animado do Igor">
 </div>
+
 
 
 
