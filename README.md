@@ -80,26 +80,19 @@ Tenho conhecimentos em Java, Python, JavaScript, React, Next.js, HTML, CSS e MyS
 </div>
 <br clear="left"/>
 
+
 ### Ferramentas
 <div style="display: inline_block"><br>
 
   <img align="left" alt="Git" title="Git" width="50px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"/>
 
-<img
-  align="left"
-  alt="GitHub"
-  title="GitHub"
-  width="50px"
-  style="padding-right: 10px;"
-  src="https://cdn.simpleicons.org/github/FFFFFF"
-/>
-          
+  <img align="left" alt="GitHub" title="GitHub" width="50px" style="padding-right: 10px;" src="https://cdn.simpleicons.org/github/FFFFFF"/>
 
   <img align="left" alt="Postman" title="Postman" width="50px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg"/>
 
-
 </div>
 <br clear="left"/>
+
 
 
 
