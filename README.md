@@ -90,10 +90,20 @@ Linguagens
 />
 </div>
 
-<br>
+<div style="display: inline_block"><br>
 Frameworks e Mobile
 
+<img
+    align="left"
+    alt="CSS"
+    title="CSS"
+    border_radius=10px
+    width="50px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
+/>
 
+</div>
 
 
 
