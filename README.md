@@ -94,7 +94,7 @@ Tenho conhecimentos em Java, Python, JavaScript, React, Next.js, HTML, CSS e MyS
 <br clear="left"/>
 
 ---
-📚 Formação & Cursos
+### 📚 Formação & Cursos
 🎓 Engenharia de Software — Universidade de Mogi das Cruzes (2024–2027)
 ☕ Java Completo — POO | Curso em Vídeo
 🌐 Web Frontend Completo — HTML, CSS, JS, TS, React, Next.js | Curso em Vídeo
