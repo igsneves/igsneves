@@ -90,8 +90,8 @@ Tenho conhecimentos em Java, Python, JavaScript, React, Next.js, HTML, CSS e MyS
   alt="GitHub"
   title="GitHub"
   width="50px"
-  style="padding-right: 10px; filter: invert(1);"
-  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
+  style="padding-right: 10px;"
+  src="https://cdn.simpleicons.org/github/FFFFFF"
 />
           
 
