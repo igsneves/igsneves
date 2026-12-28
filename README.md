@@ -32,7 +32,6 @@ Tenho conhecimentos em Java, Python, JavaScript, React, Next.js, HTML, CSS e MyS
 ### 🛠️ Linguagens e Tecnologias
 Linguagens
 <div style="display: inline_block"><br>
-  <img align="center" alt="Igor-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
   
   <img
     align="left"
@@ -41,6 +40,15 @@ Linguagens
     width="50px"
     style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" 
+  />
+
+  <img
+    align="left"
+    alt="CSS"
+    title="CSS"
+    width="50px"
+    style="padding-right: 10px;"
+    src="<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />" 
   />
           
   <img align="center" alt="Igor-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
