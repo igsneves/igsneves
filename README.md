@@ -1,8 +1,14 @@
 ## 👋 Oiii eu sou Igor da Silva Neves, estudante de Engenharia de Software na Universidade de Mogi das Cruzes (UMC)!
 
-🎓 Atualmente estudo **Engenharia de Software**.  
-💻 Tenho conhecimento em **Python, Java, JavaScript, HTML, CSS e MySQL**.  
-🚀 Estou sempre em busca de aprender mais na área de **desenvolvimento de software**.  
+Sou estudante de Engenharia de Software e desenvolvedor freelancer, interessado em criar soluções tecnológicas que atendam às necessidades reais. Gosto de participar de todas as etapas de um projeto, desde a ideia inicial e definição dos requisitos até o desenvolvimento, testes e implementação.
+
+Tenho conhecimentos em Java, Python, JavaScript, React, Next.js, HTML, CSS e MySQL, além de interesse em desenvolvimento back-end, integração de APIs e modelagem de bancos de dados. Busco constantemente aprimorar minhas habilidades, explorar novas tecnologias e desenvolver aplicações cada vez mais completas e eficientes.
+
+🚀 Foco atual: Inteligência Artificial, desenvolvimento de software e Gestão de Projetos.
+
+💼 Objetivo: Evoluir profissionalmente, colaborar em projetos desafiadores e construir soluções que gerem resultados.
+
+📫 Aberto a oportunidades de estágio, posições júnior e projetos freelance.
 
 <div style="display: inline_block"><br>
   <img align="center" alt="Igor-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
