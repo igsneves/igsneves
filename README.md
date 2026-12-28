@@ -7,9 +7,10 @@
   >
 </div>
 </br>
-<div> 
+
+<div align="center"> 
   <a href="https://www.linkedin.com/in/igor-neves-6246182b7" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank", position="center">
+    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a> 
 </div>
 
