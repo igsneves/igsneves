@@ -10,6 +10,40 @@ Tenho conhecimentos em Java, Python, JavaScript, React, Next.js, HTML, CSS e MyS
 
 📫 Aberto a oportunidades de estágio, posições júnior e projetos freelance.
 
+---
+
+🔴 🟡 🟢
+                         ~/igor-neves
+
+$ whoami
+> Igor da Silva Neves
+
+$ cat perfil.txt
+> Estudante de Engenharia de Software @ UMC
+> Desenvolvedor Freelancer
+> Focado em desenvolvimento de software
+> Sempre buscando novos desafios e aprendizados
+
+$ tech_stack
+> Java • Python • JavaScript
+> React • Next.js • HTML • CSS
+> MySQL • Spring Boot
+
+$ current_focus
+> Inteligência Artificial
+> Gestão de Projetos
+> Desenvolvimento Back-end
+
+$ git status
+> Aprendendo e evoluindo constantemente... ✓
+> Desenvolvendo projetos na prática... ✓
+> Aberto a oportunidades... ✓
+
+$ _
+
+
+---
+
   
 ##
 
