@@ -31,79 +31,74 @@ Tenho conhecimentos em Java, Python, JavaScript, React, Next.js, HTML, CSS e MyS
 ---
 ### 🛠️ Linguagens e Tecnologias
 Linguagens
+
 <div style="display: inline_block"><br>
-  
-<img
+
+  <img
     align="left"
-    alt="CSS"
-    title="CSS"
+    alt="Java"
+    title="Java"
     width="50px"
     style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" 
-/>
-<img
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"
+  />
+
+  <img
     align="left"
-    alt="CSS"
-    title="CSS"
+    alt="Python"
+    title="Python"
     width="50px"
     style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
-/>
-          
-<img
-    align="left"
-    alt="CSS"
-    title="CSS"
-    width="40px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
-/>
+  />
 
-<img
+  <img
     align="left"
-    alt="CSS"
-    title="CSS"
-    border_radius=10px
+    alt="JavaScript"
+    title="JavaScript"
     width="50px"
     style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"        
-/>
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+  />
 
-<img
+  <img
     align="left"
-    alt="CSS"
-    title="CSS"
-    border_radius=10px
+    alt="TypeScript"
+    title="TypeScript"
+    width="50px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg"
+  />
+
+  <img
+    align="left"
+    alt="Dart"
+    title="Dart"
+    width="50px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg"
+  />
+
+  <img
+    align="left"
+    alt="HTML5"
+    title="HTML5"
+    width="50px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
+  />
+
+  <img
+    align="left"
+    alt="CSS3"
+    title="CSS3"
     width="50px"
     style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
-/>
-
-<img
-  align="left"
-  alt="CSS"
-  title="CSS"
-  border_radius=10px
-  width="50px"
-  style="padding-right: 10px;"  
-  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg"
-/>
-</div>
-
-<div style="display: inline_block"><br>
-Frameworks e Mobile
-
-<img
-    align="left"
-    alt="CSS"
-    title="CSS"
-    border_radius=10px
-    width="50px"
-    style="padding-right: 10px;"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
-/>
+  />
 
 </div>
+<br clear="left"/>
 
 
 
