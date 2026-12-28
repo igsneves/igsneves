@@ -35,4 +35,4 @@ Tenho conhecimentos em Java, Python, JavaScript, React, Next.js, HTML, CSS e MyS
 
 ### 📊 Estatísticas
 
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=anuraghazra)](https://github.com/stats-organization/github-stats-extended)
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=igsneves)](https://github.com/stats-organization/github-stats-extended)
