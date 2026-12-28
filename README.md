@@ -106,7 +106,7 @@ Tenho conhecimentos em Java, Python, JavaScript, React, Next.js, HTML, CSS e MyS
 📈 Excel Avançado | Fundação Bradesco
 
 ---  
-##
+### Atividade e contribuições no GitHub
 
 <picture align="center">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/igsneves/igsneves/output/github-contribution-grid-snake-dark.svg">
@@ -115,4 +115,16 @@ Tenho conhecimentos em Java, Python, JavaScript, React, Next.js, HTML, CSS e MyS
 </picture>
 
 ---
+
+### 📬 Contato 
+
+Estou aberto a oportunidades de estágio ou posições júnior. Se quiser conversar, me chama!
+
+<div align="center">
+
+  <a href="https://www.linkedin.com/in/igor-neves-6246182b7" target="_blank">LinkedIn</a>
+  ·
+  <a href="mailto:SEU_EMAIL@gmail.com">igornevesreg@gmail.com</a>
+
+</div>
 
