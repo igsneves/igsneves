@@ -54,7 +54,7 @@ Linguagens
     align="left"
     alt="CSS"
     title="CSS"
-    width="50px"
+    width="40px"
     style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
 />
