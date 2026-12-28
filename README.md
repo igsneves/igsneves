@@ -63,7 +63,8 @@ Linguagens
     align="left"
     alt="CSS"
     title="CSS"
-    width="50px"
+    border-radius=10px
+    width="40px"
     style="padding-right: 10px;"
     src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg)"
 />
