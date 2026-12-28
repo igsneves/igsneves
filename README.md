@@ -90,7 +90,9 @@ Linguagens
 />
 </div>
 
+<br>
 Frameworks e Mobile
+
 
 
 
