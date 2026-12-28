@@ -116,25 +116,28 @@ Tenho conhecimentos em **Java, Python, JavaScript, React, Next.js, HTML, CSS e M
 
 <div align="center">
 
-  **Estou aberto a oportunidades de estágio, posições júnior e projetos freelance na área de tecnologia.**
+  <h3>📩 Vamos conversar?</h3>
 
-  <br><br>
+  <p>
+    Estou aberto a oportunidades de estágio, posições júnior<br>
+    e projetos freelance na área de tecnologia.
+  </p>
+
+  <br>
 
   <a href="https://www.linkedin.com/in/igor-neves-6246182b7" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  &nbsp;
-  <a href="mailto:igornevesreg@gmail.com" style="color:#0A66C2;">
-    igornevesreg@gmail.com
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
 
   <br><br>
 
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=1000&color=E87979&center=true&vCenter=true&width=500&lines=%3E+Obrigado+pela+visita!+At%C3%A9+logo+%F0%9F%91%8B"
-    alt="Obrigado pela visita!"
-  >
+  <a href="mailto:igornevesreg@gmail.com">
+    <strong>✉️ igornevesreg@gmail.com</strong>
+  </a>
+
+  <br><br>
 
 </div>
+
 
 
