@@ -33,8 +33,3 @@ Tenho conhecimentos em Java, Python, JavaScript, React, Next.js, HTML, CSS e MyS
   <img align="center" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/igsneves/igsneves/output/github-contribution-grid-snake.svg">
 </picture>
 
-### 📊 Estatísticas
-
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=igsneves)](https://github.com/stats-organization/github-stats-extended)
-
-+ https://github-stats-extended.vercel.app/api?username=igsneves&theme=radical
