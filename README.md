@@ -1,4 +1,4 @@
-## 👋 Oiii eu sou Igor da Silva Neves, estudante de Engenharia de Software na Universidade de Mogi das Cruzes (UMC)!
+## 🧑🏻‍💻 Igor da Silva Neves
 
 Sou estudante de Engenharia de Software e desenvolvedor freelancer, interessado em criar soluções tecnológicas que atendam às necessidades reais. Gosto de participar de todas as etapas de um projeto, desde a ideia inicial e definição dos requisitos até o desenvolvimento, testes e implementação.
 
