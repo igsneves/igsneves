@@ -1,9 +1,9 @@
 <div align="center">
-  <img
-    src="https://raw.githubusercontent.com/igsneves/igsneves/main/igor_terminal_github.gif"
-    width="80%"
-    alt="Terminal animado - Igor Neves"
-  >
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050b18,100:2563eb&height=220&section=header&text=Igor%20da%20Silva%20Neves&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20FULL%20STACK&descAlignY=60" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1200&color=22D3EE&center=true&vCenter=true&width=700&height=60&lines=Ol%C3%A1%2C+eu+sou+Igor+da+Silva+Neves!;Estudante+de+Engenharia+de+Software;Java+%7C+Python+%7C+JavaScript;HTML+%7C+CSS+%7C+MySQL;Tecnologia+resolvendo+problemas+reais" />
+
 </div>
 
 <br>
